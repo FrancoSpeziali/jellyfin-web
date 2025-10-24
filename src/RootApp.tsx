@@ -13,6 +13,8 @@ import RootAppRouter from 'RootAppRouter';
 const useReactQueryDevtools = window.Proxy // '@tanstack/query-devtools' requires 'Proxy', which cannot be polyfilled for legacy browsers
     && !browser.tv; // Don't use devtools on the TV as the navigation is weird
 
+// hello here's my code
+
 const RootApp = () => (
     <QueryClientProvider client={queryClient}>
         <ApiProvider>
